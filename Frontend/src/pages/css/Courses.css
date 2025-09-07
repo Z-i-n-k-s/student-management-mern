@@ -1,0 +1,224 @@
+/* Courses.css - Updated styling to match TeacherInfo */
+
+/* Existing course card styles */
+.course-card {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.course-content {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 8px 16px;
+    align-items: center;
+}
+
+.course-label {
+    color: #16a085;
+    font-weight: 600;
+    text-align: right;
+    font-size: 14px;
+}
+
+.course-value {
+    font-size: 14px;
+    color: #333;
+}
+
+/* New styles for the redesigned page */
+.detail-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f8f9fa;
+    padding: 20px;
+}
+
+.detail-card {
+    width: 100%;
+    max-width: 600px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    position: relative;
+}
+
+.detail-title {
+    color: #16a085;
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+.detail-content {
+    margin-bottom: 30px;
+}
+
+.detail-content p {
+    margin: 12px 0;
+    font-size: 15px;
+    color: #333;
+    line-height: 1.5;
+}
+
+.detail-content strong {
+    color: #16a085;
+    font-weight: 600;
+    margin-right: 5px;
+    display: inline-block;
+    min-width: 100px;
+}
+
+.back-button {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    background-color: #16a085;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 500;
+    transition: background-color 0.2s;
+    text-align: center;
+}
+
+.back-button:hover {
+    background-color: #138a72;
+}
+
+.loading-container, .not-found-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-size: 18px;
+    color: #16a085;
+}
+
+.courses-section {
+    margin-top: 20px;
+}
+
+.courses-list {
+    list-style-type: none;
+    padding-left: 10px;
+}
+
+.courses-list li {
+    padding: 5px 0;
+}
+.reviews-section {
+  margin-top: 30px;
+  border-top: 1px solid #eee;
+  padding-top: 20px;
+}
+
+.reviews-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #16a085;
+  margin-bottom: 15px;
+}
+
+.review-form {
+  margin-bottom: 20px;
+}
+
+.review-form textarea {
+  width: 100%;
+  padding: 10px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  resize: vertical;
+  margin-bottom: 10px;
+}
+
+.submit-review {
+  padding: 8px 16px;
+  background-color: #16a085;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.2s;
+}
+
+.submit-review:hover {
+  background-color: #138a72;
+}
+
+.reviews-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.review-item {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.review-item p {
+  margin: 0 0 5px;
+  font-size: 14px;
+}
+
+.review-item small {
+  display: block;
+  color: #666;
+  font-size: 12px;
+}
+
+.review-actions {
+  margin-top: 5px;
+}
+
+.review-actions button {
+  margin-right: 8px;
+  padding: 4px 8px;
+  font-size: 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.review-actions button:first-child {
+  background-color: #f0ad4e;
+  color: white;
+}
+
+.review-actions button:last-child {
+  background-color: #d9534f;
+  color: white;
+}
+
+.no-reviews {
+  color: #777;
+  font-size: 14px;
+  text-align: center;
+}
+
+
+@media (max-width: 640px) {
+    .detail-card {
+        padding: 20px;
+    }
+    
+    .detail-content strong {
+        min-width: auto;
+        display: block;
+        margin-bottom: 2px;
+    }
+}
